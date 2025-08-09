@@ -1,0 +1,36 @@
+# Core dependencies
+psycopg2-binary==2.9.7
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.0.1
+
+# OCR and Text Processing
+paddlepaddle==2.5.2
+paddleocr==2.7.0.3
+pytesseract==0.3.10
+pdf2image==1.16.3
+PyMuPDF==1.23.8
+
+# YOLO and Object Detection
+ultralytics==8.0.196
+torch==2.0.1
+torchvision==0.15.2
+
+# Image Processing
+scikit-image==0.21.0
+matplotlib==3.7.2
+
+# Database and Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+
+# Web Application
+Flask==2.3.3
+Flask-SocketIO==5.3.6
+python-socketio==5.8.0
+eventlet==0.33.3
+
+# Development and Testing
+pytest==7.4.2
+black==23.9.1
+flake8==6.1.0 

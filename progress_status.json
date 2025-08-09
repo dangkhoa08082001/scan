@@ -1,0 +1,63 @@
+{
+  "is_running": true,
+  "current_file": "1_2008.pdf",
+  "total_files": 282,
+  "completed_files": 0,
+  "current_page": 8,
+  "total_pages": 816,
+  "pages_processed": 3,
+  "trademarks_found": 15,
+  "logos_detected": 19,
+  "start_time": "2025-08-09T12:07:58.198294",
+  "current_task": "Lỗi xảy ra!",
+  "error_message": "Quá trình quét bị hủy bởi người dùng",
+  "completion_percentage": 0.0013037129745515227,
+  "estimated_time_remaining": "4689h 44m",
+  "activity_log": [
+    {
+      "timestamp": "12:06:10",
+      "message": "🚀 Bắt đầu quét trademark",
+      "level": "info"
+    },
+    {
+      "timestamp": "12:06:11",
+      "message": "📁 Bắt đầu xử lý file: test_file_1.pdf (5 trang)",
+      "level": "info"
+    },
+    {
+      "timestamp": "12:06:13",
+      "message": "✅ Hoàn thành file: test_file_1.pdf",
+      "level": "success"
+    },
+    {
+      "timestamp": "12:06:13",
+      "message": "📁 Bắt đầu xử lý file: test_file_2.pdf (3 trang)",
+      "level": "info"
+    },
+    {
+      "timestamp": "12:06:15",
+      "message": "✅ Hoàn thành file: test_file_2.pdf",
+      "level": "success"
+    },
+    {
+      "timestamp": "12:06:15",
+      "message": "🎉 Hoàn thành quét trademark!",
+      "level": "success"
+    },
+    {
+      "timestamp": "12:07:58",
+      "message": "🚀 Bắt đầu quét trademark",
+      "level": "info"
+    },
+    {
+      "timestamp": "12:09:17",
+      "message": "📁 Bắt đầu xử lý file: 1_2008.pdf (816 trang)",
+      "level": "info"
+    },
+    {
+      "timestamp": "12:13:48",
+      "message": "❌ Lỗi: Quá trình quét bị hủy bởi người dùng",
+      "level": "error"
+    }
+  ]
+}
